@@ -1,5 +1,7 @@
 # Trader
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/long2ice/trader/blob/master/LICENSE)
+
 ![kline](https://raw.githubusercontent.com/long2ice/trader/master/images/kline.png)
 
 ## Introduction
@@ -155,4 +157,4 @@ Add fund for strategy.
 ## License
 
 This project is licensed under the
-[Apache-2.0](https://github.com/long2ice/trader/blob/master/LICENSE) License.
+[MITNC-1.0](https://github.com/long2ice/trader/blob/master/LICENSE) License.
